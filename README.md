@@ -1,17 +1,3 @@
-# lab2
+Lab 2 Bmi Calculator
 
-A new Flutter project.
-
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+<img width="796" height="530" alt="Screenshot 2569-07-10 at 16 31 54" src="https://github.com/user-attachments/assets/427a65ba-448c-46e3-8a03-abf6dca2a5b2" />
